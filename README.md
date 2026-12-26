@@ -17,7 +17,7 @@ PersianSTT Pro is an independent speech recognition project by **Amir Mohammad K
 
 ## Demo
 
-[View project demonstrations and screenshots](https://github.com/amirmhkr85-ops/persian-stt-pro/releases). Demonstration media will be published here as available.
+[View the project demo (demo-v1)](https://github.com/amirmhkr85-ops/persian-stt-pro/releases/tag/demo-v1). Browse the release for available demonstration materials.
 
 ## Evaluation approach
 
